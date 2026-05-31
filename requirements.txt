@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+numpy
+pycaw
+screen-brightness-control
+comtypes
+pyautogui
+
